@@ -1,0 +1,277 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "auto_install_extensions": {
+    "vue": true,
+    "php": true
+  },
+  "languages": {
+    "PHP": {
+      "language_servers": [
+        "intelephense",
+        "!phpactor",
+        "!phptools",
+        "!phpantom",
+        "..."
+      ]
+    }
+  },
+  "lsp": {
+    "intelephense": {
+      "binary": {
+        "path": "C:\\Program Files\\nodejs\\node.exe",
+        "arguments": [
+          "C:/Users/ricar/AppData/Local/Zed/php-lsp/node_modules/intelephense/lib/intelephense.js",
+          "--stdio"
+        ]
+      }
+    }
+  },
+  "preview_tabs": {
+    "enable_preview_from_project_panel": false
+  },
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": true,
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": false,
+    "show": true
+  },
+  "debugger": {
+    "button": true
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "pending_keystrokes_indicator": true,
+    "line_endings_button": true,
+    "active_language_button": true,
+    "active_encoding_button": "enabled"
+  },
+  "edit_predictions": {
+    "button": true,
+    "allow_data_collection": "no"
+  },
+  "server_url": "https://zed.dev",
+  "proxy": "",
+  "git_graph": {
+    "date_style": "absolute"
+  },
+  "show_wrap_guides": true,
+  "wrap_guides": [120],
+  "reduce_motion": "off",
+  "hide_mouse": "never",
+  "cursor_shape": "bar",
+  "git": {
+    "show_stage_restore_buttons": true,
+    "path_style": "file_name_first",
+    "gutter_debounce": 0,
+    "stash_picker": {
+      "date_style": "absolute"
+    },
+    "hunk_style": "staged_hollow",
+    "commit_view": {
+      "expand_description": true
+    },
+    "branch_picker": {
+      "date_style": "absolute",
+      "show_author_name": true
+    },
+    "blame": {
+      "date_style": "absolute",
+      "show_avatar": false
+    },
+    "git_gutter": "tracked_files",
+    "inline_blame": {
+      "date_style": "absolute",
+      "enabled": false
+    }
+  },
+  "cursor_blink": true,
+  "text_rendering_mode": "grayscale",
+  "buffer_line_height": "standard",
+  "buffer_font_weight": 400.0,
+  "suggest_extensions": false,
+  "auto_update": false,
+  "default_open_behavior": "new_window",
+  "reveal_if_open": false,
+  "cli_default_open_behavior": "new_window",
+  "redact_private_values": false,
+  "on_new_window": "launchpad",
+  "accessible_mode": false,
+  "window_title_separator": " — ",
+  "title_bar": {
+    "show_user_picture": true,
+    "open_menus_on_hover": false,
+    "button_layout": "platform_default",
+    "show_menus": true,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_onboarding_banner": false,
+    "show_project_items": true,
+    "show_worktree_name": false,
+    "show_branch_name": true,
+    "show_branch_status_icon": true,
+    "show": "always"
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "search": {
+    "button": false,
+  },
+  "autosave": "on_focus_change",
+  "icon_theme": "JetBrains New UI Icons (Dark)",
+  "agent": {
+    "auto_generate_thread_titles": true,
+    "show_merge_conflict_indicator": false,
+    "thinking_display": "preview",
+    "terminal_init_command": "",
+    "expand_edit_card": false,
+    "expand_terminal_card": false,
+    "play_sound_when_agent_done": "never",
+    "enable_feedback": false,
+    "threads_sidebar": {
+      "auto_open": false,
+      "position": "right",
+    },
+    "default_profile": "write",
+    "sandbox_permissions": {
+      "allow_unsandboxed": true,
+    },
+    "tool_permissions": {
+      "tools": {
+        "edit_file": {
+          "default": "allow"
+        },
+        "write_file": {
+          "default": "allow",
+        },
+        "create_directory": {
+          "always_allow": [
+            {
+              "pattern": "^4fly-legado/",
+            },
+          ],
+        },
+        "terminal": {
+          "default": "allow",
+        },
+      },
+    },
+    "dock": "right",
+    "default_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6.3-astra",
+      "enable_thinking": true,
+      "effort": "low",
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "sort_by": "path",
+    "date_style": "absolute",
+    "scrollbar": {
+      "show": "auto",
+    },
+    "show_count_badge": true,
+    "commit_editor": "expanded",
+    "entry_primary_click_action": "view_file",
+    "diff_stats": true,
+    "folder_indicator": "chevron",
+    "file_icons": true,
+    "fallback_branch_name": "main",
+    "status_style": "label_color",
+    "default_width": 360.0,
+    "group_by": "staging",
+    "tree_view": true,
+    "dock": "left",
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "project_panel": {
+    "button": true,
+    "bold_folder_labels": false,
+    "auto_reveal_entries": true,
+    "folder_indicator": "both",
+    "file_icons": true,
+    "entry_spacing": "standard",
+    "auto_open": {
+      "on_paste": false
+    },
+    "sort_mode": "directories_first",
+    "hide_hidden": false,
+    "hide_root": false,
+    "indent_guides": {
+      "show": "always"
+    },
+    "sticky_scroll": false,
+    "git_status_indicator": false,
+    "diagnostic_badges": true,
+    "indent_size": 15.0,
+    "git_status": true,
+    "dock": "left",
+  },
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false,
+  },
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry",
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "effort": "low",
+        "model": "opus"
+      },
+      "type": "registry",
+    },
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Dark",
+    "dark": "One Dark",
+  },
+
+  "buffer_font_features": {
+    "calt": false,
+    "liga": false,
+  },
+  "terminal": {
+    "button": true,
+    "show_count_badge": true,
+    "font_features": {
+      "calt": false,
+      "liga": false,
+    },
+  },
+  "base_keymap": "JetBrains",
+  "tabs": {
+    "show_close_button": "always",
+    "show_diagnostics": "off",
+    "file_icons": true,
+    "git_status": true,
+  },
+  "theme_overrides": {
+    "One Dark": {
+      "created": "#629755",
+      "modified": "#6897BB",
+      "deleted": "#808080",
+      "ignored": "#727238",
+      "conflict": "#D5756C",
+      "renamed": "#6D9CBE",
+    },
+  },
+}
