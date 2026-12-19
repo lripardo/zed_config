@@ -12,6 +12,11 @@
     "php": true
   },
   "languages": {
+    "Go": {
+      "tasks": {
+        "enabled": false
+      }
+    },
     "PHP": {
       "language_servers": [
         "intelephense",
@@ -20,17 +25,6 @@
         "!phpantom",
         "..."
       ]
-    }
-  },
-  "lsp": {
-    "intelephense": {
-      "binary": {
-        "path": "C:\\Program Files\\nodejs\\node.exe",
-        "arguments": [
-          "C:/Users/ricar/AppData/Local/Zed/php-lsp/node_modules/intelephense/lib/intelephense.js",
-          "--stdio"
-        ]
-      }
     }
   },
   "preview_tabs": {
